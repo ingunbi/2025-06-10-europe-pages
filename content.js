@@ -1089,6 +1089,6 @@ window.TRAVEL_JOURNAL = {
       ]
     }
   ],
-  "siteUrl": "https://ingunbi.github.io/2025-06-10-europe",
-  "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys"
+  "siteUrl": "https://ingunbi.github.io/2025-06-10-europe-pages/",
+  "hubUrl": "https://ingunbi.github.io/our-travel-journal-pages/#journeys"
 };
